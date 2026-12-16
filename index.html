@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190810">
+<title>Ainda Escolho Nós ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#160810;--wine:#310e1d;--rose:#e7a1b2;--soft:#f5e2e7;--gold:#d9b58b;--muted:#c9aab4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--soft);font-family:Poppins,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 15%,#552035 0%,#2a101d 42%,#12070d 100%)}body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.15;background-image:radial-gradient(#f7cbd6 1px,transparent 1px);background-size:45px 45px}.petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}.petal{position:absolute;top:-30px;color:#e9a4b7;opacity:.65;animation:fall linear infinite}@keyframes fall{to{transform:translate3d(50px,110vh,0) rotate(650deg)}}.music{position:fixed;right:16px;top:16px;z-index:10;border:1px solid #b86b83;background:#260d19dd;color:#ffeaf0;border-radius:30px;padding:10px 15px;font:12px Poppins;backdrop-filter:blur(8px);cursor:pointer}.music span{color:var(--rose);margin-right:5px}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:90px 22px 70px;position:relative}.hero-inner{max-width:760px;animation:rise 1.5s ease both}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}.heart{font-size:35px;color:#ee9db2;animation:pulse 2s infinite;text-shadow:0 0 24px #e76d91}@keyframes pulse{50%{transform:scale(1.17)}}h1{font:clamp(58px,12vw,100px)/1.05 'Great Vibes',cursive;color:#f0bdca;text-shadow:0 0 28px #a43c5c;margin:18px 0}.eyebrow{font-size:10px;letter-spacing:4px;color:var(--gold);text-transform:uppercase}.lead{font:italic clamp(18px,4vw,24px)/1.8 'Playfair Display',serif;color:#f5dfe5;max-width:630px;margin:25px auto}.small{color:var(--muted);font-size:12px;letter-spacing:1px}.btn{display:inline-block;border:1px solid #d88ba1;color:#fff1f4;text-decoration:none;background:linear-gradient(135deg,#70223d,#a33c5b);border-radius:40px;padding:14px 25px;margin-top:28px;box-shadow:0 8px 30px #0005;cursor:pointer;font:13px Poppins;transition:.3s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 35px #b34a6c55}.scroll{position:absolute;bottom:23px;color:#c99aa8;font-size:10px;letter-spacing:3px}.section{padding:90px 22px;max-width:900px;margin:auto;text-align:center}.section:nth-of-type(even){background:#210c16aa}.kicker{color:var(--gold);font-size:10px;letter-spacing:4px;text-transform:uppercase}.section h2{font:clamp(43px,9vw,64px) 'Great Vibes',cursive;color:var(--rose);font-weight:400;margin:12px 0 24px}.section p{font:17px/2 'Playfair Display',serif;color:#ead4db;max-width:700px;margin:14px auto}.rule{width:75px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}.quote{border:1px solid #8f4b60;border-radius:18px;padding:28px 24px;background:#2b101d99;max-width:700px;margin:28px auto;box-shadow:0 15px 45px #0003}.quote p{font-style:italic}.promise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin-top:30px}.promise{border:1px solid #744052;background:#2a101d99;border-radius:16px;padding:24px 18px}.promise b{display:block;color:#efb8c6;font:22px 'Playfair Display',serif;margin-bottom:10px}.promise p{font:14px/1.8 Poppins;margin:0;color:#ddc4cc}.timeline{max-width:620px;margin:25px auto;text-align:left;border-left:1px solid #a85c73;padding-left:25px}.moment{position:relative;margin:0 0 28px}.moment:before{content:'♥';position:absolute;left:-33px;color:#e89db1}.moment strong{color:#efb6c5;font:22px 'Playfair Display',serif}.moment p{font:14px/1.8 Poppins;margin:8px 0}.final{min-height:80vh;display:grid;place-items:center;padding:80px 22px;text-align:center}.final h2{font:clamp(54px,11vw,82px) 'Great Vibes',cursive;color:#f0b8c7;font-weight:400}.final p{max-width:650px;font:italic 19px/2 'Playfair Display',serif;color:#f2dce2}.footer{text-align:center;padding:25px;color:#a77d8b;font-size:10px;letter-spacing:2px}.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}.reveal.visible{opacity:1;transform:none}.toplink{color:#e7a1b2;text-decoration:none;font-size:12px}audio{display:none}@media(max-width:600px){.section{padding:70px 20px}.section p{font-size:16px}.music{top:12px;right:10px}.hero{padding-top:95px}}
+</style>
+</head>
+<body>
+<div class="petals" id="petals"></div>
+<audio id="song" src="musica.m4a" preload="auto" loop playsinline></audio>
+<button class="music" id="musicBtn" type="button"><span>♫</span> Ativar música</button>
+<header class="hero" id="inicio">
+ <div class="hero-inner"><div class="heart">♥</div><div class="eyebrow">Uma carta feita com o coração</div><h1>Ainda Escolho Nós</h1>
+ <div class="rule"></div><p class="lead">Eu não posso mudar o que aconteceu, mas posso escolher, todos os dias, fazer diferente por nós.</p>
+ <p class="small">Para você, minha morena. Com carinho, sinceridade e amor.</p>
+ <a class="btn" href="#carta">Abra meu coração ♥</a></div><div class="scroll">DESLIZE DEVAGAR ↓</div>
+</header>
+<main>
+<section class="section reveal" id="carta"><div class="kicker">01 · Uma carta para você</div><h2>Minha morena...</h2><div class="quote"><p>Eu queria encontrar as palavras certas para expressar tudo o que sinto, mas talvez nenhuma frase consiga mostrar completamente o quanto você é importante para mim.</p><p>Não estou fazendo este cantinho para apagar o que aconteceu, nem para fingir que nada te machucou. Fiz porque quero reconhecer meus erros, cuidar melhor do que temos e mostrar que meu amor também precisa aparecer nas minhas atitudes.</p><p>Você merece respeito, consideração, segurança e carinho. Eu quero aprender a te oferecer isso todos os dias, não apenas quando existe o medo de te perder.</p></div></section>
+<section class="section reveal" id="erros"><div class="kicker">02 · Com sinceridade</div><h2>Eu reconheço meus erros</h2><p>Eu sei que minhas escolhas podem machucar quem eu amo. Não quero diminuir seus sentimentos, discutir sobre o que você sentiu ou procurar desculpas para aquilo que fiz.</p><p>Quero ouvir você de verdade, entender o que te machucou e assumir a responsabilidade pela minha parte. Sei que confiança não se exige: ela se constrói, com tempo, respeito e constância.</p><div class="rule"></div><p><em>Meu arrependimento precisa ser maior que uma mensagem bonita. Ele precisa aparecer na maneira como ajo daqui pra frente.</em></p></section>
+<section class="section reveal" id="significado"><div class="kicker">03 · O que você significa</div><h2>Você é muito importante para mim</h2><p>Você não é apenas alguém com quem eu converso. É a pessoa com quem sonho dividir os dias simples, as risadas inesperadas, os planos, os desafios e o futuro que imaginamos juntos.</p><p>Eu amo seu jeitinho, amo quando me chama de amor, e até nos dias difíceis quero aprender a cuidar melhor do nosso relacionamento.</p></section>
+<section class="section reveal" id="promessas"><div class="kicker">04 · Compromissos, não palavras vazias</div><h2>O que quero demonstrar</h2><div class="promise-grid">
+ <div class="promise"><b>Respeito</b><p>Respeitar você, seus sentimentos e os limites do nosso relacionamento.</p></div>
+ <div class="promise"><b>Honestidade</b><p>Ser transparente e não esconder aquilo que pode afetar nossa confiança.</p></div>
+ <div class="promise"><b>Escuta</b><p>Ouvir antes de responder, sem transformar sua dor em discussão.</p></div>
+ <div class="promise"><b>Constância</b><p>Demonstrar amor também nos pequenos gestos e nos dias comuns.</p></div>
+ <div class="promise"><b>Responsabilidade</b><p>Assumir minhas escolhas e mudar comportamentos, não apenas pedir desculpas.</p></div>
+ <div class="promise"><b>Cuidado</b><p>Fazer você se sentir respeitada, valorizada e acolhida ao meu lado.</p></div>
+ </div></section>
+<section class="section reveal" id="historia"><div class="kicker">05 · Nossa história</div><h2>Onde tudo começou</h2><div class="timeline">
+ <div class="moment"><strong>Uma live, um encontro</strong><p>Nossa história começou de um jeito que talvez nenhum de nós imaginasse: em uma live, com uma simples troca de olhares e conversas.</p></div>
+ <div class="moment"><strong>As conversas</strong><p>Depois vieram as conversas, as brincadeiras e a vontade de conhecer cada vez mais um ao outro.</p></div>
+ <div class="moment"><strong>O começo de nós</strong><p>E, quando nossos caminhos se cruzaram também fora das lives, aquela história ganhou um significado ainda mais especial.</p></div>
+ <div class="moment"><strong>O que ainda podemos construir</strong><p>Não quero que nossa história seja definida por um erro. Quero que o futuro seja construído com escolhas melhores, respeito e amor verdadeiro.</p></div>
+ </div></section>
+<section class="final reveal" id="final"><div><div class="heart">♥</div><h2>Ainda escolho nós</h2><p>Eu não espero que este site resolva tudo, nem que você esqueça o que sentiu. Só quero que saiba que meu desejo é fazer diferente e cuidar melhor do amor que existe entre nós.</p><p>Sei que palavras não bastam. Quero deixar que minhas atitudes falem, um dia de cada vez.</p><p style="color:#efb6c5">Eu te amo, minha morena. ❤️</p><div class="rule"></div><a class="toplink" href="#inicio">Voltar ao começo ↑</a></div></section>
+</main>
+<footer class="footer">FEITO COM CARINHO · AINDA ESCOLHO NÓS ❤️</footer>
+<script>
+const petals=document.getElementById('petals');
+for(let i=0;i<24;i++){const p=document.createElement('span');p.className='petal';p.textContent=['✿','❀','♥'][i%3];p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*12)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.fontSize=(10+Math.random()*13)+'px';petals.appendChild(p)}
+const song=document.getElementById('song'), musicBtn=document.getElementById('musicBtn');
+function labelMusic(playing){musicBtn.innerHTML=playing?'<span>♫</span> Pausar música':'<span>♫</span> Ativar música'}
+async function playMusic(){try{await song.play();labelMusic(true)}catch(e){labelMusic(false)}}
+musicBtn.addEventListener('click',async()=>{if(song.paused){await playMusic()}else{song.pause();labelMusic(false)}});
+// O navegador pode bloquear autoplay. Tentamos ao carregar e oferecemos o botão como alternativa.
+window.addEventListener('load',playMusic);
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
